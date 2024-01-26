@@ -1,0 +1,12 @@
+# This will be the COE shard match file.
+# For a complete introduction visit the official docs at: https://espanso.org/docs/
+
+# Please also review the confulence page before making any changes.
+#
+# Matches are substitution rules: when you type the "trigger" string
+# it gets replaced by the "replace" string.
+# If you are in this file and want to update the prefix using vim you can run `:%s/;;/:/g` to update it to the default string.
+matches:
+  # Get ticket
+  - trigger: ";;red"
+    replace: "{color:red}[[text]]{color}"

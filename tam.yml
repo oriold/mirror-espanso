@@ -1,0 +1,19 @@
+# Snippets related to tam-specific workflows.
+
+matches:
+  # To send a ticket to TSEs to review
+  - trigger: "tam-tse-review"
+    replace: |
+      [~bosun.bot] tse review
+
+      Draft: {{gdoc.link}}
+
+      $|$
+    vars:
+      - name: gdoc
+        type: form
+        params:
+          layout: "Google Doc Link: [[link]]"
+          fields:
+            link:
+              default: "{{clipboard}}"
