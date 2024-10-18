@@ -10,3 +10,11 @@ matches:
   # Get ticket
   - trigger: ";;red"
     replace: "{color:red}[[text]]{color}"
+  - trigger: ";;pr"
+    form: "PROACTIVE-[[var]]"
+  - trigger: ";;hp"
+    form: "HELP-[[var]]"
+  - trigger: ";;cp"
+    form: "CLOUDOPS-[[var]]"
+  - trigger: ";;jml"
+    form: "(https://jira.mongodb.org/browse/[[var]])[[[var]]]"
