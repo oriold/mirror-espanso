@@ -22,7 +22,7 @@ matches:
       - name: "form1"
         type: form
         params:
-          layout: "Ticket:"
+          layout: "Ticket: [[ticket]]"
       - name: "jira_url"
         type: form
         params:
