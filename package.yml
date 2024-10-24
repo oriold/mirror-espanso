@@ -17,5 +17,4 @@ matches:
   - trigger: ";;cp"
     form: "CLOUDOPS-[[var]]"
   - trigger: ";;jml"
-    form: |
-      (https://jira.mongodb.org/browse/{{ticket}})[{{ticket}}]
+    form: "(https://jira.mongodb.org/browse/{{ticket}})[{{ticket}}]"
