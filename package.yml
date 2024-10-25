@@ -27,4 +27,4 @@ matches:
         type: form
         params:
           layout: |
-            (https://jira.mongodb.org/browse/{{form1.ticket}})[{{form1.ticket}}]
+            [{{form1.ticket}}](https://jira.mongodb.org/browse/{{form1.ticket}})
